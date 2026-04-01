@@ -6,7 +6,7 @@ import { ToasterProvider } from "./toaster-provider";
 import { ReduxProvider } from "./redux-provider";
 import { QueryProvider } from "./query-provider";
 
-export function Providers({ children }: { children: ReactNode }) {
+function Providers({ children }: { children: ReactNode }) {
   return (
     <StrictMode>
       <I18nProvider>
@@ -23,3 +23,5 @@ export function Providers({ children }: { children: ReactNode }) {
     </StrictMode>
   );
 }
+
+export default Providers;
