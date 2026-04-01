@@ -7,7 +7,7 @@ import { store } from './store'
 
 const queryClient = new QueryClient()
 
-export function Providers({ children }: { children: React.ReactNode }) {
+export default function Providers({ children }: { children: React.ReactNode }) {
   return (
     <StrictMode>
       <Provider store={store}>
