@@ -3,8 +3,3 @@ export type User = {
   name: string;
   email: string;
 };
-
-export type AuthState = {
-  user: User | null;
-  isAuthenticated: boolean;
-};
