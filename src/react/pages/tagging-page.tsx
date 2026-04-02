@@ -1,10 +1,10 @@
-import { useDispatch } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { logout } from "@/store/slices/auth.slice";
+import { useAppDispatch } from "@/hooks";
 import { Button } from "@/components/ui/button";
 
 export default function TaggingPage() {
-  const dispatch = useDispatch();
+  const dispatch = useAppDispatch();
   const navigate = useNavigate();
 
   const handleLogout = () => {

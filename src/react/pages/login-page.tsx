@@ -1,12 +1,12 @@
 import { useTranslation } from "react-i18next";
-import { useDispatch } from "react-redux";
 import { useNavigate } from "react-router-dom";
 import { login } from "@/store/slices/auth.slice";
+import { useAppDispatch } from "@/hooks";
 import { Button } from "@/components/ui/button";
 
 export default function LoginPage() {
   const { t } = useTranslation();
-  const dispatch = useDispatch();
+  const dispatch = useAppDispatch();
   const navigate = useNavigate();
 
   const handleLogin = () => {
