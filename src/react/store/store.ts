@@ -10,17 +10,17 @@ import {
   REGISTER,
 } from 'redux-persist'
 import storage from './persist-storage'
-import counterReducer from './slices/counterSlice'
+import authReducer from './slices/auth.slice'
 
 const persistConfig = {
   key: 'root',
   version: 1,
   storage,
-  whitelist: ['counter'], // Only persist these slices
+  whitelist: ['auth'], // Only persist these slices
 }
 
 const rootReducer = {
-  counter: counterReducer,
+  auth: authReducer,
 }
 
 const combinedReducer = combineReducers(rootReducer)
