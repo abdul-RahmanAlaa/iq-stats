@@ -1,0 +1,768 @@
+[
+  {
+    "id": "action_pass_1",
+    "label": "Pass",
+    "outcomeGroups": [
+      {
+        "id": "og_complete_incomplete_1",
+        "label": "complete - incomplete",
+        "options": [
+          {
+            "id": "opt_complete_0",
+            "label": "complete"
+          },
+          {
+            "id": "opt_incomplete_1",
+            "label": "incomplete"
+          }
+        ]
+      },
+      {
+        "id": "og_high_low_ground_2",
+        "label": "High-Low-Ground",
+        "options": [
+          {
+            "id": "opt_high_0",
+            "label": "High"
+          },
+          {
+            "id": "opt_low_1",
+            "label": "Low"
+          },
+          {
+            "id": "opt_ground_2",
+            "label": "Ground"
+          }
+        ]
+      },
+      {
+        "id": "og_right_left_headers_other_parts_3",
+        "label": "Right - Left -Headers-Other parts",
+        "options": [
+          {
+            "id": "opt_right_0",
+            "label": "Right"
+          },
+          {
+            "id": "opt_left_1",
+            "label": "Left"
+          },
+          {
+            "id": "opt_headers_2",
+            "label": "Headers"
+          },
+          {
+            "id": "opt_other_parts_3",
+            "label": "Other parts"
+          }
+        ]
+      },
+      {
+        "id": "og_open_play_freekick_throw_ins_corners_goal_kick_4",
+        "label": "Open Play - Freekick-Throw ins-corners-Goal kick",
+        "options": [
+          {
+            "id": "opt_open_play_0",
+            "label": "Open Play"
+          },
+          {
+            "id": "opt_freekick_1",
+            "label": "Freekick"
+          },
+          {
+            "id": "opt_throw_ins_2",
+            "label": "Throw ins"
+          },
+          {
+            "id": "opt_corners_3",
+            "label": "corners"
+          },
+          {
+            "id": "opt_goal_kick_4",
+            "label": "Goal kick"
+          }
+        ]
+      },
+      {
+        "id": "og_assist_key_pass_5",
+        "label": "Assist - Key pass",
+        "options": [
+          {
+            "id": "opt_assist_0",
+            "label": "Assist"
+          },
+          {
+            "id": "opt_key_pass_1",
+            "label": "Key pass"
+          }
+        ]
+      },
+      {
+        "id": "og_if_incomplete_out_offside_interception_ballrecovery_6",
+        "label": "if incomplete ( Out - Offside - interception - BallRecovery)",
+        "options": [
+          {
+            "id": "opt_if_incomplete_out_0",
+            "label": "if incomplete ( Out"
+          },
+          {
+            "id": "opt_offside_1",
+            "label": "Offside"
+          },
+          {
+            "id": "opt_interception_2",
+            "label": "interception"
+          },
+          {
+            "id": "opt_ballrecovery_3",
+            "label": "BallRecovery)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_cross_2",
+    "label": "Cross",
+    "outcomeGroups": [
+      {
+        "id": "og_complete_incomplete_1",
+        "label": "complete - incomplete",
+        "options": [
+          {
+            "id": "opt_complete_0",
+            "label": "complete"
+          },
+          {
+            "id": "opt_incomplete_1",
+            "label": "incomplete"
+          }
+        ]
+      },
+      {
+        "id": "og_high_low_ground_2",
+        "label": "High-Low-Ground",
+        "options": [
+          {
+            "id": "opt_high_0",
+            "label": "High"
+          },
+          {
+            "id": "opt_low_1",
+            "label": "Low"
+          },
+          {
+            "id": "opt_ground_2",
+            "label": "Ground"
+          }
+        ]
+      },
+      {
+        "id": "og_right_left_headers_other_parts_3",
+        "label": "Right - Left -Headers-Other parts",
+        "options": [
+          {
+            "id": "opt_right_0",
+            "label": "Right"
+          },
+          {
+            "id": "opt_left_1",
+            "label": "Left"
+          },
+          {
+            "id": "opt_headers_2",
+            "label": "Headers"
+          },
+          {
+            "id": "opt_other_parts_3",
+            "label": "Other parts"
+          }
+        ]
+      },
+      {
+        "id": "og_open_play_freekick_throw_ins_corners_goal_kick_4",
+        "label": "Open Play - Freekick-Throw ins-corners-Goal kick",
+        "options": [
+          {
+            "id": "opt_open_play_0",
+            "label": "Open Play"
+          },
+          {
+            "id": "opt_freekick_1",
+            "label": "Freekick"
+          },
+          {
+            "id": "opt_throw_ins_2",
+            "label": "Throw ins"
+          },
+          {
+            "id": "opt_corners_3",
+            "label": "corners"
+          },
+          {
+            "id": "opt_goal_kick_4",
+            "label": "Goal kick"
+          }
+        ]
+      },
+      {
+        "id": "og_assist_key_pass_5",
+        "label": "Assist - Key pass",
+        "options": [
+          {
+            "id": "opt_assist_0",
+            "label": "Assist"
+          },
+          {
+            "id": "opt_key_pass_1",
+            "label": "Key pass"
+          }
+        ]
+      },
+      {
+        "id": "og_if_incomplete_out_offside_interception_ballrecovery_6",
+        "label": "if incomplete ( Out - Offside - interception - BallRecovery)",
+        "options": [
+          {
+            "id": "opt_if_incomplete_out_0",
+            "label": "if incomplete ( Out"
+          },
+          {
+            "id": "opt_offside_1",
+            "label": "Offside"
+          },
+          {
+            "id": "opt_interception_2",
+            "label": "interception"
+          },
+          {
+            "id": "opt_ballrecovery_3",
+            "label": "BallRecovery)"
+          }
+        ]
+      },
+      {
+        "id": "og_in_swing_out_swing_7",
+        "label": "In swing - Out swing",
+        "options": [
+          {
+            "id": "opt_in_swing_0",
+            "label": "In swing"
+          },
+          {
+            "id": "opt_out_swing_1",
+            "label": "Out swing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_shot_3",
+    "label": "Shot",
+    "outcomeGroups": [
+      {
+        "id": "og_goal_offtarget_blocked_saved_hitwoodwork_1",
+        "label": "Goal - OffTarget- Blocked-Saved - Hitwoodwork",
+        "options": [
+          {
+            "id": "opt_goal_0",
+            "label": "Goal"
+          },
+          {
+            "id": "opt_offtarget_1",
+            "label": "OffTarget"
+          },
+          {
+            "id": "opt_blocked_2",
+            "label": "Blocked"
+          },
+          {
+            "id": "opt_saved_3",
+            "label": "Saved"
+          },
+          {
+            "id": "opt_hitwoodwork_4",
+            "label": "Hitwoodwork"
+          }
+        ]
+      },
+      {
+        "id": "og_right_left_headers_other_parts_3",
+        "label": "Right - Left -Headers-Other parts",
+        "options": [
+          {
+            "id": "opt_right_0",
+            "label": "Right"
+          },
+          {
+            "id": "opt_left_1",
+            "label": "Left"
+          },
+          {
+            "id": "opt_headers_2",
+            "label": "Headers"
+          },
+          {
+            "id": "opt_other_parts_3",
+            "label": "Other parts"
+          }
+        ]
+      },
+      {
+        "id": "og_open_play_freekick_corners_penalty_4",
+        "label": "Open Play - Freekick-corners-Penalty",
+        "options": [
+          {
+            "id": "opt_open_play_0",
+            "label": "Open Play"
+          },
+          {
+            "id": "opt_freekick_1",
+            "label": "Freekick"
+          },
+          {
+            "id": "opt_corners_2",
+            "label": "corners"
+          },
+          {
+            "id": "opt_penalty_3",
+            "label": "Penalty"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_dribble_4",
+    "label": "Dribble",
+    "outcomeGroups": [
+      {
+        "id": "og_complete_incomplete_over_run_1",
+        "label": "complete - incomplete - Over Run",
+        "options": [
+          {
+            "id": "opt_complete_0",
+            "label": "complete"
+          },
+          {
+            "id": "opt_incomplete_1",
+            "label": "incomplete"
+          },
+          {
+            "id": "opt_over_run_2",
+            "label": "Over Run"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_dispossessed_5",
+    "label": "Dispossessed",
+    "outcomeGroups": [
+      {
+        "id": "og_lost_possession_1",
+        "label": "Lost possession",
+        "options": [
+          {
+            "id": "opt_lost_possession_0",
+            "label": "Lost possession"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_miscontrol_6",
+    "label": "Miscontrol",
+    "outcomeGroups": [
+      {
+        "id": "og_lost_possession_1",
+        "label": "Lost possession",
+        "options": [
+          {
+            "id": "opt_lost_possession_0",
+            "label": "Lost possession"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_offside_7",
+    "label": "Offside",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_foul_conceded_8",
+    "label": "Foul conceded",
+    "outcomeGroups": [
+      {
+        "id": "og_advantage_penalty_defensive_1",
+        "label": "Advantage-Penalty-Defensive",
+        "options": [
+          {
+            "id": "opt_advantage_0",
+            "label": "Advantage"
+          },
+          {
+            "id": "opt_penalty_1",
+            "label": "Penalty"
+          },
+          {
+            "id": "opt_defensive_2",
+            "label": "Defensive"
+          }
+        ]
+      },
+      {
+        "id": "og_yellow_card_red_card_5",
+        "label": "Yellow Card - Red Card",
+        "options": [
+          {
+            "id": "opt_yellow_card_0",
+            "label": "Yellow Card"
+          },
+          {
+            "id": "opt_red_card_1",
+            "label": "Red Card"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_duels_aerials_ground_9",
+    "label": "Duels ( Aerials - Ground)",
+    "outcomeGroups": [
+      {
+        "id": "og_won_success_in_play_lost_in_play_lost_out_1",
+        "label": "Won - Success in Play - Lost in Play - Lost Out",
+        "options": [
+          {
+            "id": "opt_won_0",
+            "label": "Won"
+          },
+          {
+            "id": "opt_success_in_play_1",
+            "label": "Success in Play"
+          },
+          {
+            "id": "opt_lost_in_play_2",
+            "label": "Lost in Play"
+          },
+          {
+            "id": "opt_lost_out_3",
+            "label": "Lost Out"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_interception_10",
+    "label": "Interception",
+    "outcomeGroups": [
+      {
+        "id": "og_won_success_in_play_lost_in_play_lost_out_1",
+        "label": "Won - Success in Play - Lost in Play - Lost Out",
+        "options": [
+          {
+            "id": "opt_won_0",
+            "label": "Won"
+          },
+          {
+            "id": "opt_success_in_play_1",
+            "label": "Success in Play"
+          },
+          {
+            "id": "opt_lost_in_play_2",
+            "label": "Lost in Play"
+          },
+          {
+            "id": "opt_lost_out_3",
+            "label": "Lost Out"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_clearance_11",
+    "label": "Clearance",
+    "outcomeGroups": [
+      {
+        "id": "og_right_left_headers_other_parts_3",
+        "label": "Right - Left -Headers-Other parts",
+        "options": [
+          {
+            "id": "opt_right_0",
+            "label": "Right"
+          },
+          {
+            "id": "opt_left_1",
+            "label": "Left"
+          },
+          {
+            "id": "opt_headers_2",
+            "label": "Headers"
+          },
+          {
+            "id": "opt_other_parts_3",
+            "label": "Other parts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_block_12",
+    "label": "Block",
+    "outcomeGroups": [
+      {
+        "id": "og_deflection_normal_save_block_1",
+        "label": "Deflection-Normal _Save Block",
+        "options": [
+          {
+            "id": "opt_deflection_0",
+            "label": "Deflection"
+          },
+          {
+            "id": "opt_normal_save_block_1",
+            "label": "Normal _Save Block"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_ballrecovery_13",
+    "label": "Ballrecovery",
+    "outcomeGroups": [
+      {
+        "id": "og_failure_offensive_recovery_1",
+        "label": "Failure-Offensive Recovery",
+        "options": [
+          {
+            "id": "opt_failure_0",
+            "label": "Failure"
+          },
+          {
+            "id": "opt_offensive_recovery_1",
+            "label": "Offensive Recovery"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_pressure_14",
+    "label": "Pressure",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_50_50_15",
+    "label": "50\\50",
+    "outcomeGroups": [
+      {
+        "id": "og_won_lost_1",
+        "label": "Won - Lost",
+        "options": [
+          {
+            "id": "opt_won_0",
+            "label": "Won"
+          },
+          {
+            "id": "opt_lost_1",
+            "label": "Lost"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_dribble_past_16",
+    "label": "Dribble Past",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_foul_commited_17",
+    "label": "Foul Commited",
+    "outcomeGroups": [
+      {
+        "id": "og_standard_penalty_advantage_1",
+        "label": "Standard-Penalty-Advantage",
+        "options": [
+          {
+            "id": "opt_standard_0",
+            "label": "Standard"
+          },
+          {
+            "id": "opt_penalty_1",
+            "label": "Penalty"
+          },
+          {
+            "id": "opt_advantage_2",
+            "label": "Advantage"
+          }
+        ]
+      },
+      {
+        "id": "og_yellow_card_red_card_5",
+        "label": "Yellow Card - Red Card",
+        "options": [
+          {
+            "id": "opt_yellow_card_0",
+            "label": "Yellow Card"
+          },
+          {
+            "id": "opt_red_card_1",
+            "label": "Red Card"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_own_goal_against_18",
+    "label": "Own Goal Against",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_goalkeeper_saved_shot_19",
+    "label": "Goalkeeper saved shot",
+    "outcomeGroups": [
+      {
+        "id": "og_open_play_freekick_corners_penalty_4",
+        "label": "Open Play - Freekick-corners-Penalty",
+        "options": [
+          {
+            "id": "opt_open_play_0",
+            "label": "Open Play"
+          },
+          {
+            "id": "opt_freekick_1",
+            "label": "Freekick"
+          },
+          {
+            "id": "opt_corners_2",
+            "label": "corners"
+          },
+          {
+            "id": "opt_penalty_3",
+            "label": "Penalty"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_goalkeeper_save_prevented_own_shot_20",
+    "label": "Goalkeeper save(Prevented Own Shot)",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_goalkeeper_cross_saved_21",
+    "label": "Goalkeeper cross saved",
+    "outcomeGroups": [
+      {
+        "id": "og_open_play_freekick_throw_ins_corners_4",
+        "label": "Open Play - Freekick-Throw ins-corners",
+        "options": [
+          {
+            "id": "opt_open_play_0",
+            "label": "Open Play"
+          },
+          {
+            "id": "opt_freekick_1",
+            "label": "Freekick"
+          },
+          {
+            "id": "opt_throw_ins_2",
+            "label": "Throw ins"
+          },
+          {
+            "id": "opt_corners_3",
+            "label": "corners"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_goalkeeper_smother_22",
+    "label": "GoalKeeper Smother",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_goalkeeper_conceded_goal_23",
+    "label": "GoalKeeper conceded Goal",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_goalkeeper_sweeper_24",
+    "label": "GoalKeeper sweeper",
+    "outcomeGroups": []
+  },
+  {
+    "id": "action_substitution_25",
+    "label": "Substitution",
+    "outcomeGroups": [
+      {
+        "id": "og_in_out_1",
+        "label": "In - Out",
+        "options": [
+          {
+            "id": "opt_in_0",
+            "label": "In"
+          },
+          {
+            "id": "opt_out_1",
+            "label": "Out"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_stoppage_26",
+    "label": "Stoppage",
+    "outcomeGroups": [
+      {
+        "id": "og_injury_ball_defect_1",
+        "label": "Injury - Ball Defect",
+        "options": [
+          {
+            "id": "opt_injury_0",
+            "label": "Injury"
+          },
+          {
+            "id": "opt_ball_defect_1",
+            "label": "Ball Defect"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "action_ball_drop_27",
+    "label": "Ball drop",
+    "outcomeGroups": [
+      {
+        "id": "og_injury_ball_defect_1",
+        "label": "Injury - Ball Defect",
+        "options": [
+          {
+            "id": "opt_injury_0",
+            "label": "Injury"
+          },
+          {
+            "id": "opt_ball_defect_1",
+            "label": "Ball Defect"
+          }
+        ]
+      }
+    ]
+  }
+]

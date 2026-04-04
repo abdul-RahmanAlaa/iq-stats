@@ -1,5 +1,3 @@
-type StorageData = Record<string, string>;
-
 interface StorageAdapter {
   getItem(key: string): Promise<string | null>;
   setItem(key: string, value: string): Promise<void>;
@@ -10,33 +8,30 @@ interface StorageAdapter {
   multiRemove(keys: string[]): Promise<void>;
 }
 
-const data: StorageData = {};
-
 const storage: StorageAdapter = {
   async getItem(key) {
-    return data[key] ?? null;
+    return window.electronStore.get(key);
   },
   async setItem(key, value) {
-    data[key] = value;
+    return window.electronStore.set(key, value);
   },
   async removeItem(key) {
-    delete data[key];
+    return window.electronStore.delete(key);
   },
   async getAllKeys() {
-    return Object.keys(data);
+    return window.electronStore.keys();
   },
   async multiGet(keys) {
-    return keys.map((k) => [k, data[k]]);
+    const values = await Promise.all(
+      keys.map((k) => window.electronStore.get(k)),
+    );
+    return keys.map((k, i) => [k, values[i] ?? undefined]);
   },
   async multiSet(pairs) {
-    pairs.forEach(([k, v]) => {
-      data[k] = v;
-    });
+    await Promise.all(pairs.map(([k, v]) => window.electronStore.set(k, v)));
   },
   async multiRemove(keys) {
-    keys.forEach((k) => {
-      delete data[k];
-    });
+    await Promise.all(keys.map((k) => window.electronStore.delete(k)));
   },
 };
 
